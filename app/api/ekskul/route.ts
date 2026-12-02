@@ -1,0 +1,1 @@
+import {NextResponse} from 'next/server'; import {EKSKUL_AWAL} from '@/lib/data'; export async function GET(){ return NextResponse.json(EKSKUL_AWAL); }
